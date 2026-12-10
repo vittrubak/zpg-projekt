@@ -1,0 +1,13 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Folder Name="/Solution Items/">
+    <File Path="projektOOP1/clock.h" />
+    <File Path="projektOOP1/earth.h" />
+    <File Path="projektOOP1/moon.h" />
+    <File Path="projektOOP1/rocket.h" />
+    <File Path="projektOOP1/sun.h" />
+  </Folder>
+  <Project Path="projektOOP1/projektOOP1.vcxproj" Id="2c9e4a4a-6b1f-4a2a-9b3d-1a7c8e5f4a02" />
+</Solution>

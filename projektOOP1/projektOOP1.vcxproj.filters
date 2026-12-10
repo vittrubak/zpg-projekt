@@ -1,0 +1,303 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Aplikace</Filter>
+    </ClCompile>
+    <ClCompile Include="Application.cpp">
+      <Filter>Aplikace</Filter>
+    </ClCompile>
+    <ClCompile Include="ShaderProgram.cpp">
+      <Filter>Vykreslování</Filter>
+    </ClCompile>
+    <ClCompile Include="Model.cpp">
+      <Filter>Vykreslování</Filter>
+    </ClCompile>
+    <ClCompile Include="Shader.cpp">
+      <Filter>Vykreslování</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene.cpp">
+      <Filter>Aplikace</Filter>
+    </ClCompile>
+    <ClCompile Include="DrawableObject.cpp">
+      <Filter>Vykreslování</Filter>
+    </ClCompile>
+    <ClCompile Include="Transformation.cpp">
+      <Filter>Transformace</Filter>
+    </ClCompile>
+    <ClCompile Include="Models.cpp">
+      <Filter>Vykreslování</Filter>
+    </ClCompile>
+    <ClCompile Include="TransformationComponent.cpp">
+      <Filter>Transformace</Filter>
+    </ClCompile>
+    <ClCompile Include="Rotate.cpp">
+      <Filter>Transformace</Filter>
+    </ClCompile>
+    <ClCompile Include="Scale.cpp">
+      <Filter>Transformace</Filter>
+    </ClCompile>
+    <ClCompile Include="Translate.cpp">
+      <Filter>Transformace</Filter>
+    </ClCompile>
+    <ClCompile Include="DynamicRotate.cpp">
+      <Filter>Transformace</Filter>
+    </ClCompile>
+    <ClCompile Include="BezierMove.cpp">
+      <Filter>Transformace</Filter>
+    </ClCompile>
+    <ClCompile Include="LineMove.cpp">
+      <Filter>Transformace</Filter>
+    </ClCompile>
+    <ClCompile Include="RandomMove.cpp">
+      <Filter>Transformace</Filter>
+    </ClCompile>
+    <ClCompile Include="Camera.cpp">
+      <Filter>Kamera a Observer</Filter>
+    </ClCompile>
+    <ClCompile Include="Subject.cpp">
+      <Filter>Kamera a Observer</Filter>
+    </ClCompile>
+    <ClCompile Include="Light.cpp">
+      <Filter>Vzhled</Filter>
+    </ClCompile>
+    <ClCompile Include="Material.cpp">
+      <Filter>Vzhled</Filter>
+    </ClCompile>
+    <ClCompile Include="Texture.cpp">
+      <Filter>Vzhled</Filter>
+    </ClCompile>
+    <ClCompile Include="CubeMap.cpp">
+      <Filter>Vzhled</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Application.h">
+      <Filter>Aplikace</Filter>
+    </ClInclude>
+    <ClInclude Include="ShaderProgram.h">
+      <Filter>Vykreslování</Filter>
+    </ClInclude>
+    <ClInclude Include="Model.h">
+      <Filter>Vykreslování</Filter>
+    </ClInclude>
+    <ClInclude Include="Shader.h">
+      <Filter>Vykreslování</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene.h">
+      <Filter>Aplikace</Filter>
+    </ClInclude>
+    <ClInclude Include="DrawableObject.h">
+      <Filter>Vykreslování</Filter>
+    </ClInclude>
+    <ClInclude Include="Transformation.h">
+      <Filter>Transformace</Filter>
+    </ClInclude>
+    <ClInclude Include="Models.h">
+      <Filter>Vykreslování</Filter>
+    </ClInclude>
+    <ClInclude Include="sphere.h">
+      <Filter>Modely (data)</Filter>
+    </ClInclude>
+    <ClInclude Include="bushes.h">
+      <Filter>Modely (data)</Filter>
+    </ClInclude>
+    <ClInclude Include="tree.h">
+      <Filter>Modely (data)</Filter>
+    </ClInclude>
+    <ClInclude Include="OpenGL.h">
+      <Filter>Modely (data)</Filter>
+    </ClInclude>
+    <ClInclude Include="truLog.h">
+      <Filter>Modely (data)</Filter>
+    </ClInclude>
+    <ClInclude Include="TransformationComponent.h">
+      <Filter>Transformace</Filter>
+    </ClInclude>
+    <ClInclude Include="Rotate.h">
+      <Filter>Transformace</Filter>
+    </ClInclude>
+    <ClInclude Include="Scale.h">
+      <Filter>Transformace</Filter>
+    </ClInclude>
+    <ClInclude Include="Translate.h">
+      <Filter>Transformace</Filter>
+    </ClInclude>
+    <ClInclude Include="DynamicRotate.h">
+      <Filter>Transformace</Filter>
+    </ClInclude>
+    <ClInclude Include="BezierMove.h">
+      <Filter>Transformace</Filter>
+    </ClInclude>
+    <ClInclude Include="LineMove.h">
+      <Filter>Transformace</Filter>
+    </ClInclude>
+    <ClInclude Include="RandomMove.h">
+      <Filter>Transformace</Filter>
+    </ClInclude>
+    <ClInclude Include="Camera.h">
+      <Filter>Kamera a Observer</Filter>
+    </ClInclude>
+    <ClInclude Include="Subject.h">
+      <Filter>Kamera a Observer</Filter>
+    </ClInclude>
+    <ClInclude Include="Observer.h">
+      <Filter>Kamera a Observer</Filter>
+    </ClInclude>
+    <ClInclude Include="Light.h">
+      <Filter>Vzhled</Filter>
+    </ClInclude>
+    <ClInclude Include="Material.h">
+      <Filter>Vzhled</Filter>
+    </ClInclude>
+    <ClInclude Include="Texture.h">
+      <Filter>Vzhled</Filter>
+    </ClInclude>
+    <ClInclude Include="CubeMap.h">
+      <Filter>Vzhled</Filter>
+    </ClInclude>
+    <ClInclude Include="skybox_model.h">
+      <Filter>Modely (data)</Filter>
+    </ClInclude>
+    <ClInclude Include="fiona_model.h">
+      <Filter>Modely (data)</Filter>
+    </ClInclude>
+    <ClInclude Include="EB408_model.h">
+      <Filter>Modely (data)</Filter>
+    </ClInclude>
+    <ClInclude Include="Whiteboard_model.h">
+      <Filter>Modely (data)</Filter>
+    </ClInclude>
+    <ClInclude Include="table_model.h">
+      <Filter>Modely (data)</Filter>
+    </ClInclude>
+    <ClInclude Include="OrangeChair_model.h">
+      <Filter>Modely (data)</Filter>
+    </ClInclude>
+    <ClInclude Include="plain.h">
+      <Filter>Modely (data)</Filter>
+    </ClInclude>
+    <ClInclude Include="clock.h">
+      <Filter>Modely (data)</Filter>
+    </ClInclude>
+    <ClInclude Include="earth.h">
+      <Filter>Modely (data)</Filter>
+    </ClInclude>
+    <ClInclude Include="sun.h">
+      <Filter>Modely (data)</Filter>
+    </ClInclude>
+    <ClInclude Include="moon.h">
+      <Filter>Modely (data)</Filter>
+    </ClInclude>
+    <ClInclude Include="shrek_model.h">
+      <Filter>Modely (data)</Filter>
+    </ClInclude>
+    <ClInclude Include="teren_model.h">
+      <Filter>Modely (data)</Filter>
+    </ClInclude>
+    <ClInclude Include="Door_model.h">
+      <Filter>Modely (data)</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="shaders\basic1.vert">
+      <Filter>shader</Filter>
+    </None>
+    <None Include="shaders\basic.frag">
+      <Filter>shader</Filter>
+    </None>
+    <None Include="shaders\basic.vert">
+      <Filter>shader</Filter>
+    </None>
+    <None Include="shaders\basic1.frag">
+      <Filter>shader</Filter>
+    </None>
+    <None Include="shaders\color.frag">
+      <Filter>shader</Filter>
+    </None>
+    <None Include="shaders\tree.vert">
+      <Filter>shader</Filter>
+    </None>
+    <None Include="shaders\bush.vert">
+      <Filter>shader</Filter>
+    </None>
+    <None Include="shaders\clock.vert">
+      <Filter>shader</Filter>
+    </None>
+    <None Include="shaders\shade.frag">
+      <Filter>shader</Filter>
+    </None>
+    <None Include="shaders\matrix.vert">
+      <Filter>shader</Filter>
+    </None>
+    <None Include="shaders\phong.frag">
+      <Filter>shader</Filter>
+    </None>
+    <None Include="ambient.frag">
+      <Filter>shader</Filter>
+    </None>
+    <None Include="shaders\blinn.frag">
+      <Filter>shader</Filter>
+    </None>
+    <None Include="shaders\ambient.frag">
+      <Filter>shader</Filter>
+    </None>
+    <None Include="shaders\lambert.frag">
+      <Filter>shader</Filter>
+    </None>
+    <None Include="shaders\lighting.vert">
+      <Filter>shader</Filter>
+    </None>
+    <None Include="treeLighting.vert" />
+    <None Include="shaders\treeLighting.vert">
+      <Filter>shader</Filter>
+    </None>
+    <None Include="shaders\instanced.vert">
+      <Filter>shader</Filter>
+    </None>
+    <None Include="shaders\instancedTree.vert">
+      <Filter>shader</Filter>
+    </None>
+    <None Include="shaders\pointlight.frag">
+      <Filter>shader</Filter>
+    </None>
+    <None Include="shaders\texture.frag">
+      <Filter>shader</Filter>
+    </None>
+    <None Include="shaders\texture.vert">
+      <Filter>shader</Filter>
+    </None>
+    <None Include="shaders\lights.frag">
+      <Filter>shader</Filter>
+    </None>
+    <None Include="shaders\skybox.frag">
+      <Filter>shader</Filter>
+    </None>
+    <None Include="shaders\skybox.vert">
+      <Filter>shader</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Aplikace">
+      <UniqueIdentifier>{e64dbf3d-52cd-49bc-8945-c16a7cd6967e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Vykreslování">
+      <UniqueIdentifier>{7e53f52b-fe25-4a9f-8cb9-f7017b359b94}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Vzhled">
+      <UniqueIdentifier>{60d0c5fa-8e59-4348-ae99-f62ca1c5a6c3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Kamera a Observer">
+      <UniqueIdentifier>{3f9e97ea-523c-454f-b018-48f1329253bb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Transformace">
+      <UniqueIdentifier>{b7045977-96c3-4695-aaaa-c98ae5ae76ce}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Modely (data)">
+      <UniqueIdentifier>{a813acdc-974b-42ad-b912-fe59213bcd1c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="shader">
+      <UniqueIdentifier>{5005d3da-cdd2-4bdd-8e0d-954c7ddba7b6}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

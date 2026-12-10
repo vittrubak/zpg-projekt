@@ -1,0 +1,190 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{2c9e4a4a-6b1f-4a2a-9b3d-1a7c8e5f4a02}</ProjectGuid>
+    <RootNamespace>projektOOP1</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <!-- Third-party libraries (GLM, GLFW, GLAD) vendored locally under ..\Libraries -->
+  <PropertyGroup>
+    <SharedLibrariesDir>$(ProjectDir)..\Libraries\</SharedLibrariesDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(SharedLibrariesDir)glm-master;$(SharedLibrariesDir)glfw-3.5.1.bin.WIN64\include;$(SharedLibrariesDir)gladd\include;$(SharedLibrariesDir)stb;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>opengl32.lib;glu32.lib;glfw3.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(SharedLibrariesDir)glfw-3.5.1.bin.WIN64\lib-vc2026;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(SharedLibrariesDir)glm-master;$(SharedLibrariesDir)glfw-3.5.1.bin.WIN64\include;$(SharedLibrariesDir)gladd\include;$(SharedLibrariesDir)stb;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>opengl32.lib;glu32.lib;glfw3.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(SharedLibrariesDir)glfw-3.5.1.bin.WIN64\lib-vc2026;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="DynamicRotate.cpp" />
+    <ClCompile Include="BezierMove.cpp" />
+    <ClCompile Include="LineMove.cpp" />
+    <ClCompile Include="RandomMove.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="Application.cpp" />
+    <ClCompile Include="Rotate.cpp" />
+    <ClCompile Include="Scale.cpp" />
+    <ClCompile Include="ShaderProgram.cpp" />
+    <ClCompile Include="Model.cpp" />
+    <ClCompile Include="Shader.cpp" />
+    <ClCompile Include="Scene.cpp" />
+    <ClCompile Include="DrawableObject.cpp" />
+    <ClCompile Include="Transformation.cpp" />
+    <ClCompile Include="Models.cpp" />
+    <ClCompile Include="TransformationComponent.cpp" />
+    <ClCompile Include="Translate.cpp" />
+    <ClCompile Include="Camera.cpp" />
+    <ClCompile Include="Subject.cpp" />
+    <ClCompile Include="Light.cpp" />
+    <ClCompile Include="Material.cpp" />
+    <ClCompile Include="Texture.cpp" />
+    <ClCompile Include="CubeMap.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Application.h" />
+    <ClInclude Include="Door_model.h" />
+    <ClInclude Include="DynamicRotate.h" />
+    <ClInclude Include="BezierMove.h" />
+    <ClInclude Include="LineMove.h" />
+    <ClInclude Include="RandomMove.h" />
+    <ClInclude Include="Light.h" />
+    <ClInclude Include="Rotate.h" />
+    <ClInclude Include="Scale.h" />
+    <ClInclude Include="shrek_model.h" />
+    <ClInclude Include="teren_model.h" />
+    <ClInclude Include="TransformationComponent.h" />
+    <ClInclude Include="Translate.h" />
+    <ClInclude Include="truLog.h" />
+    <ClInclude Include="OpenGL.h" />
+    <ClInclude Include="ShaderProgram.h" />
+    <ClInclude Include="Model.h" />
+    <ClInclude Include="Shader.h" />
+    <ClInclude Include="Scene.h" />
+    <ClInclude Include="DrawableObject.h" />
+    <ClInclude Include="Transformation.h" />
+    <ClInclude Include="Models.h" />
+    <ClInclude Include="sphere.h" />
+    <ClInclude Include="bushes.h" />
+    <ClInclude Include="tree.h" />
+    <ClInclude Include="Camera.h" />
+    <ClInclude Include="Subject.h" />
+    <ClInclude Include="Observer.h" />
+    <ClInclude Include="Material.h" />
+    <ClInclude Include="Texture.h" />
+    <ClInclude Include="CubeMap.h" />
+    <ClInclude Include="skybox_model.h" />
+    <ClInclude Include="fiona_model.h" />
+    <ClInclude Include="EB408_model.h" />
+    <ClInclude Include="Whiteboard_model.h" />
+    <ClInclude Include="table_model.h" />
+    <ClInclude Include="OrangeChair_model.h" />
+    <ClInclude Include="plain.h" />
+    <ClInclude Include="clock.h" />
+    <ClInclude Include="earth.h" />
+    <ClInclude Include="sun.h" />
+    <ClInclude Include="moon.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ambient.frag" />
+    <None Include="shaders\ambient.frag" />
+    <None Include="shaders\blinn.frag" />
+    <None Include="shaders\lambert.frag" />
+    <None Include="shaders\lighting.vert" />
+    <None Include="shaders\lights.frag" />
+    <None Include="shaders\matrix.vert" />
+    <None Include="shaders\phong.frag" />
+    <None Include="shaders\pointlight.frag" />
+    <None Include="shaders\skybox.frag" />
+    <None Include="shaders\skybox.vert" />
+    <None Include="shaders\texture.frag" />
+    <None Include="shaders\texture.vert" />
+    <None Include="shaders\tree.vert" />
+    <None Include="shaders\bush.vert" />
+    <None Include="shaders\clock.vert" />
+    <None Include="shaders\shade.frag" />
+    <None Include="shaders\basic.frag" />
+    <None Include="shaders\basic.vert" />
+    <None Include="shaders\basic1.frag" />
+    <None Include="shaders\basic1.vert" />
+    <None Include="shaders\color.frag" />
+    <None Include="shaders\treeLighting.vert" />
+    <None Include="shaders\instanced.vert" />
+    <None Include="shaders\instancedTree.vert" />
+    <None Include="treeLighting.vert" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
